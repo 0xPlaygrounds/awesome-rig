@@ -76,6 +76,7 @@ These sources are useful for finding additional projects that depend on Rig:
 - [rig-mcp-server](https://github.com/pingedbrain/rig-contrib/tree/main/crates/rig-mcp-server) - Serve Rig agents and tools over the Model Context Protocol, over stdio or Streamable HTTP ([crates.io](https://crates.io/crates/rig-mcp-server)).
 - [rig-multiagent](https://github.com/pingedbrain/rig-contrib/tree/main/crates/rig-multiagent) - Swarms of Rig agents that hand work to each other and graphs of agents and functions, streamed, with questions to a person and resumable runs ([crates.io](https://crates.io/crates/rig-multiagent)).
 - [rig-otel](https://github.com/pingedbrain/rig-contrib/tree/main/crates/rig-otel) - OpenTelemetry setup for Rig: GenAI traces and metrics, sessions, trace propagation across services, and SigV4 export to Amazon CloudWatch ([crates.io](https://crates.io/crates/rig-otel)).
+- [rig-ultrafine](https://github.com/mhcurylo/ultrafine/tree/main/crates/rig-ultrafine) - Embedded, deterministic exact vector store integration for Rig backed by `ultrafine-vec` ([crates.io](https://crates.io/crates/rig-ultrafine)).
 
 ## Applications
 
